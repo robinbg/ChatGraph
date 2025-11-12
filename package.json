@@ -1,0 +1,28 @@
+{
+  "name": "chatgraph",
+  "version": "1.0.0",
+  "description": "ChatGraph - Visual Conversation DAG for AI Interactions",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "build:backend": "npm run build --prefix backend",
+    "build:frontend": "npm run build --prefix frontend",
+    "build:all": "npm run build:backend && npm run build:frontend",
+    "start:backend": "npm start --prefix backend",
+    "start:frontend": "npm run preview --prefix frontend",
+    "db:migrate": "npm run db:migrate --prefix backend"
+  },
+  "keywords": [
+    "chatgraph",
+    "conversation",
+    "dag",
+    "ai",
+    "visualization",
+    "react",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT"
+}

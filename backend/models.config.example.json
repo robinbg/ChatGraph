@@ -1,0 +1,12 @@
+{
+  "models": [
+    {
+      "id": "gpt-4o",
+      "displayName": "GPT-4o",
+      "provider": "openai",
+      "baseUrl": "https://api.openai.com/v1",
+      "apiKey": "sk-your-key-here",
+      "enabled": true
+    }
+  ]
+}
